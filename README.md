@@ -1,4 +1,4 @@
-- 👋 Hi, I’m Yuxuan Liu
+- 👋 Hi, I’m Yuxuan Liu, an undergraduate CS student at UIUC
 - 👀 I’m interested in coding, math and arts.
 - ✨ I am fascinated by artificial intelligence and virtual reality. 
 - 💞️ I’m working with my friends on game development.
